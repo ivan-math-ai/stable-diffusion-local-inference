@@ -1,3 +1,6 @@
+Background and Motivation
+This project explores practical local inference of diffusion models across different hardware environments, with a focus on reproducibility, deployment and CPU/GPU performance comparison.
+
 # Stable Diffusion Local Deployment (macOS CPU + Windows CUDA)
 
 This project demonstrates local deployment and inference of Stable Diffusion 
